@@ -1,0 +1,260 @@
+{
+  "night": "2027-01-01",
+  "rollout": "not allowed",
+  "rollout_reason": "shadow run: nothing was installed",
+  "started": "2027-01-01T23:00:01Z",
+  "ended": "2027-01-01T23:36:46Z",
+  "steps": [
+    {
+      "name": "state capture: read the clone",
+      "started": "2027-01-01T23:00:01Z",
+      "ended": "2027-01-01T23:00:04Z",
+      "result": "done",
+      "note": ""
+    },
+    {
+      "name": "state capture: roll-out of the latest night",
+      "started": "2027-01-01T23:00:04Z",
+      "ended": "2027-01-01T23:00:04Z",
+      "result": "skipped",
+      "note": "no roll-out outcomes exist yet"
+    },
+    {
+      "name": "state capture: identifiers",
+      "started": "2027-01-01T23:00:04Z",
+      "ended": "2027-01-01T23:00:04Z",
+      "result": "done",
+      "note": "1149 packages, 5 held"
+    },
+    {
+      "name": "state capture: source apt",
+      "started": "2027-01-01T23:00:04Z",
+      "ended": "2027-01-01T23:00:30Z",
+      "result": "done",
+      "note": "0 packages to upgrade, 5 kept back"
+    },
+    {
+      "name": "state capture: source nodes' package lists",
+      "started": "2027-01-01T23:00:30Z",
+      "ended": "2027-01-01T23:00:30Z",
+      "result": "done",
+      "note": "5 nodes read, 0 unreachable"
+    },
+    {
+      "name": "state capture: source git",
+      "started": "2027-01-01T23:00:30Z",
+      "ended": "2027-01-01T23:00:31Z",
+      "result": "done",
+      "note": "main is ee679c6420ea"
+    },
+    {
+      "name": "os: check the space of /boot/firmware",
+      "started": "2027-01-01T23:00:31Z",
+      "ended": "2027-01-01T23:00:31Z",
+      "result": "skipped",
+      "note": "os not checked, or nothing to upgrade"
+    },
+    {
+      "name": "os: apt-get upgrade",
+      "started": "2027-01-01T23:00:31Z",
+      "ended": "2027-01-01T23:00:31Z",
+      "result": "skipped",
+      "note": "os not checked, or nothing to upgrade"
+    },
+    {
+      "name": "os: compare with the other nodes",
+      "started": "2027-01-01T23:00:31Z",
+      "ended": "2027-01-01T23:00:32Z",
+      "result": "skipped",
+      "note": "os is not checked, or the upgrade did not run"
+    },
+    {
+      "name": "picluster3 reboot",
+      "started": "2027-01-01T23:00:32Z",
+      "ended": "2027-01-01T23:00:32Z",
+      "result": "skipped",
+      "note": "no reboot required"
+    },
+    {
+      "name": "os: full test",
+      "started": "2027-01-01T23:00:32Z",
+      "ended": "2027-01-01T23:00:32Z",
+      "result": "skipped",
+      "note": "shadow mode"
+    },
+    {
+      "name": "sw: check the schema",
+      "started": "2027-01-01T23:00:32Z",
+      "ended": "2027-01-01T23:00:33Z",
+      "result": "done",
+      "note": "no migration file differs"
+    },
+    {
+      "name": "sw: move the checkout",
+      "started": "2027-01-01T23:00:33Z",
+      "ended": "2027-01-01T23:00:33Z",
+      "result": "done",
+      "note": "ee679c6420ea -> ee679c6420ea"
+    },
+    {
+      "name": "sw: hand over to python",
+      "started": "2027-01-01T23:00:33Z",
+      "ended": "2027-01-01T23:00:33Z",
+      "result": "skipped",
+      "note": "the pins of the interpreter and the wheels are installed"
+    },
+    {
+      "name": "sw: install the pinned binaries",
+      "started": "2027-01-01T23:00:33Z",
+      "ended": "2027-01-01T23:00:37Z",
+      "result": "done",
+      "note": "the pinned binaries are installed"
+    },
+    {
+      "name": "sw: candidate environment",
+      "started": "2027-01-01T23:00:37Z",
+      "ended": "2027-01-01T23:00:47Z",
+      "result": "skipped",
+      "note": "the lock and the interpreter are the current environment's"
+    },
+    {
+      "name": "sw: full test",
+      "started": "2027-01-01T23:00:47Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "done",
+      "note": "cancelled: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s"
+    },
+    {
+      "name": "python: build the interpreter",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: candidate environment",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: wheels",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: poetry update",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: full test",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: write the new pins",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: commit and push",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "sw and python are cancelled"
+    },
+    {
+      "name": "python: switch the environment",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "there is no candidate"
+    },
+    {
+      "name": "python: record what is pending",
+      "started": "2027-01-01T23:36:41Z",
+      "ended": "2027-01-01T23:36:41Z",
+      "result": "skipped",
+      "note": "the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s"
+    },
+    {
+      "name": "binary: compare the pins with the upstream releases",
+      "started": "2027-01-01T23:36:42Z",
+      "ended": "2027-01-01T23:36:43Z",
+      "result": "done",
+      "note": "1 behind, 2 current, 0 not checked, 0 failed"
+    },
+    {
+      "name": "os-held: install the newer candidates",
+      "started": "2027-01-01T23:36:43Z",
+      "ended": "2027-01-01T23:36:46Z",
+      "result": "skipped",
+      "note": "0 candidates, none to test"
+    },
+    {
+      "name": "os-held: full test",
+      "started": "2027-01-01T23:36:46Z",
+      "ended": "2027-01-01T23:36:46Z",
+      "result": "skipped",
+      "note": "no held package was installed"
+    },
+    {
+      "name": "os-held: restore the previous versions",
+      "started": "2027-01-01T23:36:46Z",
+      "ended": "2027-01-01T23:36:46Z",
+      "result": "skipped",
+      "note": "no held package was unheld"
+    }
+  ],
+  "categories": [
+    {
+      "category": "os",
+      "result": "nothing-to-do",
+      "reason": "shadow mode: nothing was installed",
+      "failing_since": null,
+      "versions": {}
+    },
+    {
+      "category": "sw",
+      "result": "failed",
+      "reason": "the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s",
+      "failing_since": "2027-01-01T23:36:41Z",
+      "versions": {}
+    },
+    {
+      "category": "python",
+      "result": "failed",
+      "reason": "the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s",
+      "failing_since": "2027-01-01T23:36:41Z",
+      "versions": {}
+    },
+    {
+      "category": "binary",
+      "result": "nothing-to-do",
+      "reason": "newer releases: bmq-broker 0.95.28",
+      "failing_since": null,
+      "versions": {
+        "bmq-broker": "0.95.28"
+      }
+    },
+    {
+      "category": "os-held",
+      "result": "nothing-to-do",
+      "reason": "",
+      "failing_since": null,
+      "versions": {}
+    }
+  ],
+  "report": "Preparation of the night 2027-01-01: roll-out not allowed\n  shadow run: nothing was installed\n  state capture: read the clone: done (2027-01-01T23:00:01Z - 2027-01-01T23:00:04Z)\n  state capture: roll-out of the latest night: skipped (2027-01-01T23:00:04Z - 2027-01-01T23:00:04Z): no roll-out outcomes exist yet\n  state capture: identifiers: done (2027-01-01T23:00:04Z - 2027-01-01T23:00:04Z): 1149 packages, 5 held\n  state capture: source apt: done (2027-01-01T23:00:04Z - 2027-01-01T23:00:30Z): 0 packages to upgrade, 5 kept back\n  state capture: source nodes' package lists: done (2027-01-01T23:00:30Z - 2027-01-01T23:00:30Z): 5 nodes read, 0 unreachable\n  state capture: source git: done (2027-01-01T23:00:30Z - 2027-01-01T23:00:31Z): main is ee679c6420ea\n  os: check the space of /boot/firmware: skipped (2027-01-01T23:00:31Z - 2027-01-01T23:00:31Z): os not checked, or nothing to upgrade\n  os: apt-get upgrade: skipped (2027-01-01T23:00:31Z - 2027-01-01T23:00:31Z): os not checked, or nothing to upgrade\n  os: compare with the other nodes: skipped (2027-01-01T23:00:31Z - 2027-01-01T23:00:32Z): os is not checked, or the upgrade did not run\n  picluster3 reboot: skipped (2027-01-01T23:00:32Z - 2027-01-01T23:00:32Z): no reboot required\n  os: full test: skipped (2027-01-01T23:00:32Z - 2027-01-01T23:00:32Z): shadow mode\n  sw: check the schema: done (2027-01-01T23:00:32Z - 2027-01-01T23:00:33Z): no migration file differs\n  sw: move the checkout: done (2027-01-01T23:00:33Z - 2027-01-01T23:00:33Z): ee679c6420ea -> ee679c6420ea\n  sw: hand over to python: skipped (2027-01-01T23:00:33Z - 2027-01-01T23:00:33Z): the pins of the interpreter and the wheels are installed\n  sw: install the pinned binaries: done (2027-01-01T23:00:33Z - 2027-01-01T23:00:37Z): the pinned binaries are installed\n  sw: candidate environment: skipped (2027-01-01T23:00:37Z - 2027-01-01T23:00:47Z): the lock and the interpreter are the current environment's\n  sw: full test: done (2027-01-01T23:00:47Z - 2027-01-01T23:36:41Z): cancelled: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s\n  python: build the interpreter: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: candidate environment: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: wheels: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: poetry update: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: full test: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: write the new pins: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: commit and push: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): sw and python are cancelled\n  python: switch the environment: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): there is no candidate\n  python: record what is pending: skipped (2027-01-01T23:36:41Z - 2027-01-01T23:36:41Z): the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s\n  binary: compare the pins with the upstream releases: done (2027-01-01T23:36:42Z - 2027-01-01T23:36:43Z): 1 behind, 2 current, 0 not checked, 0 failed\n  os-held: install the newer candidates: skipped (2027-01-01T23:36:43Z - 2027-01-01T23:36:46Z): 0 candidates, none to test\n  os-held: full test: skipped (2027-01-01T23:36:46Z - 2027-01-01T23:36:46Z): no held package was installed\n  os-held: restore the previous versions: skipped (2027-01-01T23:36:46Z - 2027-01-01T23:36:46Z): no held package was unheld\n  os: nothing-to-do: shadow mode: nothing was installed\n  sw: failed: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s\n  python: failed: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s\n  binary: nothing-to-do: newer releases: bmq-broker 0.95.28\n  os-held: nothing-to-do\n  note: available but not upgradable on picluster3 (kept back or phased): linux-headers-raspi, linux-image-raspi, linux-modules-extra-raspi, linux-raspi, pgbackrest\n  note: pifan has packages that picluster3 lacks: libefiboot1, libefivar1, libfwupd2, libfwupdplugin5, libgcab-1.0-0, libgusb2, libmbim-glib4, libmbim-proxy, libmm-glib0, libqmi-glib5, libqmi-proxy, libraspberrypi-bin, libraspberrypi0, libtcl8.6, rpi-eeprom, tcl, tcl8.6, ubuntu-server-raspi, usb-modeswitch, usb-modeswitch-data\n  note: picurtain has packages that picluster3 lacks: i2c-tools, libefiboot1, libefivar1, libfwupd2, libfwupdplugin5, libgcab-1.0-0, libgusb2, libi2c0, libmbim-glib4, libmbim-proxy, libmm-glib0, libqmi-glib5, libqmi-proxy, libraspberrypi-bin, libraspberrypi0, libtcl8.6, read-edid, rpi-eeprom, tcl, tcl8.6\n  note: picluster1 has packages that picluster3 lacks: check-pgbackrest, libdata-dump-perl, libiw30, linux-image-5.15.0-1090-raspi, linux-modules-5.15.0-1090-raspi, linux-modules-extra-5.15.0-1090-raspi, pgbackrest-doc, wireless-tools\n  note: picluster2 has packages that picluster3 lacks: check-pgbackrest, libdata-dump-perl, linux-image-5.15.0-1054-raspi, linux-image-5.15.0-1090-raspi, linux-modules-5.15.0-1054-raspi, linux-modules-5.15.0-1090-raspi, linux-modules-extra-5.15.0-1054-raspi, linux-modules-extra-5.15.0-1090-raspi, pgbackrest-doc, python3-cachecontrol, python3-msgpack\n  note: picluster has packages that picluster3 lacks: adwaita-icon-theme, apparmor-utils, apt-transport-https, bsdmainutils, dnsutils, emacs, emacs-bin-common, emacs-common, emacs-el, emacs-gtk, grafana, gstreamer1.0-plugins-base, gstreamer1.0-tools, gtk-update-icon-cache, hicolor-icon-theme, humanity-icon-theme, influxdb, libcairo-gobject2, libcdparanoia0, libcolord2\n  note: sw and python cancelled: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s\n  note: binary bmq-broker: 0.95.0 is 28 releases behind 0.95.28 (https://github.com/bloomberg/blazingmq/releases/tag/v0.95.28)\n  note: held, only reported (pgBackRest must match the database hosts): check-pgbackrest  -> 2.5-1.pgdg22.04+1\n  note: held, only reported (pgBackRest must match the database hosts): pgbackrest 2.59.3-1.pgdg22.04+1 -> 2.60.2-1.pgdg22.04+1\n  note: held, only reported (pgBackRest must match the database hosts): pgbackrest-doc  -> 2.60.2-1.pgdg22.04+1",
+  "schema": 1
+}

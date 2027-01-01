@@ -1,0 +1,541 @@
+{
+  "run": {
+    "night": "2027-01-01",
+    "started": "2027-01-01T23:00:01Z",
+    "step": "os-held: restore the previous versions",
+    "ended": "2027-01-01T23:36:46Z",
+    "result": "done",
+    "boot_id": "",
+    "steps": [
+      {
+        "name": "state capture: read the clone",
+        "started": "2027-01-01T23:00:01Z",
+        "ended": "2027-01-01T23:00:04Z",
+        "result": "done",
+        "note": ""
+      },
+      {
+        "name": "state capture: roll-out of the latest night",
+        "started": "2027-01-01T23:00:04Z",
+        "ended": "2027-01-01T23:00:04Z",
+        "result": "skipped",
+        "note": "no roll-out outcomes exist yet"
+      },
+      {
+        "name": "state capture: identifiers",
+        "started": "2027-01-01T23:00:04Z",
+        "ended": "2027-01-01T23:00:04Z",
+        "result": "done",
+        "note": "1149 packages, 5 held"
+      },
+      {
+        "name": "state capture: source apt",
+        "started": "2027-01-01T23:00:04Z",
+        "ended": "2027-01-01T23:00:30Z",
+        "result": "done",
+        "note": "0 packages to upgrade, 5 kept back"
+      },
+      {
+        "name": "state capture: source nodes' package lists",
+        "started": "2027-01-01T23:00:30Z",
+        "ended": "2027-01-01T23:00:30Z",
+        "result": "done",
+        "note": "5 nodes read, 0 unreachable"
+      },
+      {
+        "name": "state capture: source git",
+        "started": "2027-01-01T23:00:30Z",
+        "ended": "2027-01-01T23:00:31Z",
+        "result": "done",
+        "note": "main is ee679c6420ea"
+      },
+      {
+        "name": "os: check the space of /boot/firmware",
+        "started": "2027-01-01T23:00:31Z",
+        "ended": "2027-01-01T23:00:31Z",
+        "result": "skipped",
+        "note": "os not checked, or nothing to upgrade"
+      },
+      {
+        "name": "os: apt-get upgrade",
+        "started": "2027-01-01T23:00:31Z",
+        "ended": "2027-01-01T23:00:31Z",
+        "result": "skipped",
+        "note": "os not checked, or nothing to upgrade"
+      },
+      {
+        "name": "os: compare with the other nodes",
+        "started": "2027-01-01T23:00:31Z",
+        "ended": "2027-01-01T23:00:32Z",
+        "result": "skipped",
+        "note": "os is not checked, or the upgrade did not run"
+      },
+      {
+        "name": "picluster3 reboot",
+        "started": "2027-01-01T23:00:32Z",
+        "ended": "2027-01-01T23:00:32Z",
+        "result": "skipped",
+        "note": "no reboot required"
+      },
+      {
+        "name": "os: full test",
+        "started": "2027-01-01T23:00:32Z",
+        "ended": "2027-01-01T23:00:32Z",
+        "result": "skipped",
+        "note": "shadow mode"
+      },
+      {
+        "name": "sw: check the schema",
+        "started": "2027-01-01T23:00:32Z",
+        "ended": "2027-01-01T23:00:33Z",
+        "result": "done",
+        "note": "no migration file differs"
+      },
+      {
+        "name": "sw: move the checkout",
+        "started": "2027-01-01T23:00:33Z",
+        "ended": "2027-01-01T23:00:33Z",
+        "result": "done",
+        "note": "ee679c6420ea -> ee679c6420ea"
+      },
+      {
+        "name": "sw: hand over to python",
+        "started": "2027-01-01T23:00:33Z",
+        "ended": "2027-01-01T23:00:33Z",
+        "result": "skipped",
+        "note": "the pins of the interpreter and the wheels are installed"
+      },
+      {
+        "name": "sw: install the pinned binaries",
+        "started": "2027-01-01T23:00:33Z",
+        "ended": "2027-01-01T23:00:37Z",
+        "result": "done",
+        "note": "the pinned binaries are installed"
+      },
+      {
+        "name": "sw: candidate environment",
+        "started": "2027-01-01T23:00:37Z",
+        "ended": "2027-01-01T23:00:47Z",
+        "result": "skipped",
+        "note": "the lock and the interpreter are the current environment's"
+      },
+      {
+        "name": "sw: full test",
+        "started": "2027-01-01T23:00:47Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "done",
+        "note": "cancelled: the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s"
+      },
+      {
+        "name": "python: build the interpreter",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: candidate environment",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: wheels",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: poetry update",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: full test",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: write the new pins",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: commit and push",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "sw and python are cancelled"
+      },
+      {
+        "name": "python: switch the environment",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "there is no candidate"
+      },
+      {
+        "name": "python: record what is pending",
+        "started": "2027-01-01T23:36:41Z",
+        "ended": "2027-01-01T23:36:41Z",
+        "result": "skipped",
+        "note": "the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s"
+      },
+      {
+        "name": "binary: compare the pins with the upstream releases",
+        "started": "2027-01-01T23:36:42Z",
+        "ended": "2027-01-01T23:36:43Z",
+        "result": "done",
+        "note": "1 behind, 2 current, 0 not checked, 0 failed"
+      },
+      {
+        "name": "os-held: install the newer candidates",
+        "started": "2027-01-01T23:36:43Z",
+        "ended": "2027-01-01T23:36:46Z",
+        "result": "skipped",
+        "note": "0 candidates, none to test"
+      },
+      {
+        "name": "os-held: full test",
+        "started": "2027-01-01T23:36:46Z",
+        "ended": "2027-01-01T23:36:46Z",
+        "result": "skipped",
+        "note": "no held package was installed"
+      },
+      {
+        "name": "os-held: restore the previous versions",
+        "started": "2027-01-01T23:36:46Z",
+        "ended": "2027-01-01T23:36:46Z",
+        "result": "skipped",
+        "note": "no held package was unheld"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "apt",
+      "status": "read",
+      "read_at": "2027-01-01T23:00:30Z",
+      "reason": "",
+      "findings": {
+        "checked": true,
+        "upgradable": [],
+        "kept_back": [
+          "linux-headers-raspi",
+          "linux-image-raspi",
+          "linux-modules-extra-raspi",
+          "linux-raspi",
+          "pgbackrest"
+        ]
+      }
+    },
+    {
+      "source": "apt-nodes",
+      "status": "read",
+      "read_at": "2027-01-01T23:00:30Z",
+      "reason": "",
+      "findings": {
+        "upgradable": {
+          "pifan": [],
+          "picurtain": [],
+          "picluster1": [],
+          "picluster2": [],
+          "picluster": []
+        },
+        "unreachable": {},
+        "missing_on_picluster3": {
+          "pifan": [
+            "libefiboot1",
+            "libefivar1",
+            "libfwupd2",
+            "libfwupdplugin5",
+            "libgcab-1.0-0",
+            "libgusb2",
+            "libmbim-glib4",
+            "libmbim-proxy",
+            "libmm-glib0",
+            "libqmi-glib5",
+            "libqmi-proxy",
+            "libraspberrypi-bin",
+            "libraspberrypi0",
+            "libtcl8.6",
+            "rpi-eeprom",
+            "tcl",
+            "tcl8.6",
+            "ubuntu-server-raspi",
+            "usb-modeswitch",
+            "usb-modeswitch-data"
+          ],
+          "picurtain": [
+            "i2c-tools",
+            "libefiboot1",
+            "libefivar1",
+            "libfwupd2",
+            "libfwupdplugin5",
+            "libgcab-1.0-0",
+            "libgusb2",
+            "libi2c0",
+            "libmbim-glib4",
+            "libmbim-proxy",
+            "libmm-glib0",
+            "libqmi-glib5",
+            "libqmi-proxy",
+            "libraspberrypi-bin",
+            "libraspberrypi0",
+            "libtcl8.6",
+            "read-edid",
+            "rpi-eeprom",
+            "tcl",
+            "tcl8.6",
+            "ubuntu-server-raspi",
+            "usb-modeswitch",
+            "usb-modeswitch-data"
+          ],
+          "picluster1": [
+            "check-pgbackrest",
+            "libdata-dump-perl",
+            "libiw30",
+            "linux-image-5.15.0-1090-raspi",
+            "linux-modules-5.15.0-1090-raspi",
+            "linux-modules-extra-5.15.0-1090-raspi",
+            "pgbackrest-doc",
+            "wireless-tools"
+          ],
+          "picluster2": [
+            "check-pgbackrest",
+            "libdata-dump-perl",
+            "linux-image-5.15.0-1054-raspi",
+            "linux-image-5.15.0-1090-raspi",
+            "linux-modules-5.15.0-1054-raspi",
+            "linux-modules-5.15.0-1090-raspi",
+            "linux-modules-extra-5.15.0-1054-raspi",
+            "linux-modules-extra-5.15.0-1090-raspi",
+            "pgbackrest-doc",
+            "python3-cachecontrol",
+            "python3-msgpack"
+          ],
+          "picluster": [
+            "adwaita-icon-theme",
+            "apparmor-utils",
+            "apt-transport-https",
+            "bsdmainutils",
+            "dnsutils",
+            "emacs",
+            "emacs-bin-common",
+            "emacs-common",
+            "emacs-el",
+            "emacs-gtk",
+            "grafana",
+            "gstreamer1.0-plugins-base",
+            "gstreamer1.0-tools",
+            "gtk-update-icon-cache",
+            "hicolor-icon-theme",
+            "humanity-icon-theme",
+            "influxdb",
+            "libcairo-gobject2",
+            "libcdparanoia0",
+            "libcolord2",
+            "libdrm-amdgpu1",
+            "libdrm-nouveau2",
+            "libdrm-radeon1",
+            "libepoxy0",
+            "libfontenc1",
+            "libgdk-pixbuf-2.0-0",
+            "libgdk-pixbuf2.0-bin",
+            "libgdk-pixbuf2.0-common",
+            "libgif7",
+            "libgl1",
+            "libgl1-amber-dri",
+            "libgl1-mesa-dri",
+            "libglapi-mesa",
+            "libglvnd0",
+            "libglx-mesa0",
+            "libglx0",
+            "libgstreamer-plugins-base1.0-0",
+            "libgtk-3-0",
+            "libgtk-3-bin",
+            "libgtk-3-common",
+            "libice6",
+            "liblcms2-2",
+            "libm17n-0",
+            "libogg0",
+            "libopus0",
+            "liborc-0.4-0",
+            "libotf1",
+            "libpangocairo-1.0-0",
+            "libpangoft2-1.0-0",
+            "libqrencode4",
+            "libraspberrypi-bin",
+            "libraspberrypi0",
+            "librsvg2-2",
+            "librsvg2-common",
+            "libsm6",
+            "libtheora0",
+            "libvisual-0.4-0",
+            "libvorbis0a",
+            "libvorbisenc2",
+            "libwayland-client0",
+            "libwayland-cursor0",
+            "libwayland-egl1",
+            "libx11-xcb1",
+            "libxaw7",
+            "libxcb-dri2-0",
+            "libxcb-dri3-0",
+            "libxcb-glx0",
+            "libxcb-present0",
+            "libxcb-shape0",
+            "libxcb-sync1",
+            "libxcb-xfixes0",
+            "libxcursor1",
+            "libxft2",
+            "libxinerama1",
+            "libxkbfile1",
+            "libxmu6",
+            "libxshmfence1",
+            "libxt6",
+            "libxv1",
+            "libxxf86dga1",
+            "libxxf86vm1",
+            "linux-image-5.11.0-1015-raspi",
+            "linux-image-5.15.0-1090-raspi",
+            "linux-image-5.15.0-1108-raspi",
+            "linux-modules-5.11.0-1015-raspi",
+            "linux-modules-5.15.0-1090-raspi",
+            "linux-modules-5.15.0-1108-raspi",
+            "linux-modules-extra-5.15.0-1090-raspi",
+            "linux-modules-extra-5.15.0-1108-raspi",
+            "loki",
+            "m17n-db",
+            "ncal",
+            "nfs-kernel-server",
+            "postgresql-13",
+            "python3-apparmor",
+            "python3-cachecontrol",
+            "python3-libapparmor",
+            "python3-msgpack",
+            "qrencode",
+            "ubuntu-mono",
+            "x11-utils",
+            "xbitmaps",
+            "xterm"
+          ]
+        }
+      }
+    },
+    {
+      "source": "git",
+      "status": "read",
+      "read_at": "2027-01-01T23:00:31Z",
+      "reason": "",
+      "findings": {
+        "commit": "ee679c6420ea00703a260290690050a11eb10d24"
+      }
+    },
+    {
+      "source": "swpy",
+      "status": "read",
+      "read_at": "2027-01-01T23:36:41Z",
+      "reason": "",
+      "findings": {
+        "status": "cancelled",
+        "target": "ee679c6420ea00703a260290690050a11eb10d24",
+        "moved": false,
+        "candidate": false,
+        "prev_sw": "ee679c6420ea00703a260290690050a11eb10d24",
+        "prev_python": "c24a8d378893f106c9a5750d4ea878c608cd95bb56f07847f0992c9068931362",
+        "reason": "the full test failed (failing since 2027-01-01): d      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s",
+        "kind": "failed"
+      }
+    },
+    {
+      "source": "binary:garage",
+      "status": "read",
+      "read_at": "2027-01-01T23:36:42Z",
+      "reason": "",
+      "findings": {
+        "pinned": "2.6.0",
+        "latest": "2.6.0",
+        "behind": 0,
+        "notes": "https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0"
+      }
+    },
+    {
+      "source": "binary:bmq-broker",
+      "status": "read",
+      "read_at": "2027-01-01T23:36:42Z",
+      "reason": "",
+      "findings": {
+        "pinned": "0.95.0",
+        "latest": "0.95.28",
+        "behind": 28,
+        "notes": "https://github.com/bloomberg/blazingmq/releases/tag/v0.95.28"
+      }
+    },
+    {
+      "source": "binary:bmq-wheel",
+      "status": "read",
+      "read_at": "2027-01-01T23:36:43Z",
+      "reason": "",
+      "findings": {
+        "pinned": "1.2.3",
+        "latest": "1.2.3",
+        "behind": 0,
+        "notes": "https://github.com/bloomberg/blazingmq-sdk-python/releases/tag/v1.2.3"
+      }
+    },
+    {
+      "source": "os-held",
+      "status": "read",
+      "read_at": "2027-01-01T23:36:46Z",
+      "reason": "",
+      "findings": {
+        "results": {},
+        "candidates": {}
+      }
+    }
+  ],
+  "identifiers": {
+    "os": "fe8d35059a2bb5fbbe71f57be5d0ded502e46dc1274f45fc3ef4e43db02f34c1",
+    "sw": "ee679c6420ea00703a260290690050a11eb10d24",
+    "python": "c24a8d378893f106c9a5750d4ea878c608cd95bb56f07847f0992c9068931362",
+    "binary": "c244ede9e3eb3c23f30f443ed3d18eb707157067d10758b4ce72cd5544bddd24",
+    "os_held": "813020f8e3a7bf4e98a9fd234cbbf037086322790063bdd13b900d67e24f4eba"
+  },
+  "tested": {
+    "combined": {
+      "identifier": "7abcbab577a7622f",
+      "result": "fail",
+      "since": "2027-01-01T23:36:41Z",
+      "at": "2027-01-01T23:36:41Z",
+      "detail": "ED planning/test/test_planning_utils.py::test_powerup_today - assert False\nFAILED planning/test/test_planning_utils.py::test_powerup_tomorrow - assert F...\nintegration tests: Preparing...\nintegration tests: 11/11 tests\nsystem tests: Preparing...\nsystem tests: 0/23 tests\nsystem tests: 8/23 tests\nsystem tests: 19/23 tests\nsystem tests: 23/23 tests\n\ntests         executed    passed    failed   skipped      time\nunit              2968      2966         2        13    10m17s\nintegration         11        11         0         0     0m57s\nsystem              23        23         0         0     3m47s"
+    }
+  },
+  "pending": {
+    "os": {},
+    "sw_commit": "",
+    "python_id": "",
+    "interpreter": "",
+    "artefacts": [],
+    "since": ""
+  },
+  "holds": {
+    "unheld": false,
+    "since": null,
+    "packages": [],
+    "debs_dir": ""
+  },
+  "upgraded": [],
+  "checkout_before_move": "ee679c6420ea00703a260290690050a11eb10d24",
+  "last_passed_commit": "",
+  "stop_cleared_at": null,
+  "report_sent_night": "2027-01-01",
+  "schema": 1
+}
