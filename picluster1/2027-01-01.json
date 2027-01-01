@@ -1,0 +1,30 @@
+{
+  "node": "picluster1",
+  "night": "2027-01-01",
+  "started": "2027-01-01T13:52:10Z",
+  "ended": "2027-01-01T23:37:57Z",
+  "result": "skipped",
+  "reason": "shadow run: nothing was installed",
+  "steps": [
+    {
+      "name": "roll-out start",
+      "started": "2027-01-01T13:52:10Z",
+      "ended": "2027-01-01T23:37:57Z",
+      "result": "skipped",
+      "note": "shadow run: nothing was installed"
+    }
+  ],
+  "categories": [],
+  "reboot_needed": false,
+  "rebooted": false,
+  "slot_wait_seconds": 0,
+  "past_deadline": false,
+  "verification": {
+    "started": null,
+    "ended": null,
+    "passed": null,
+    "failed_checks": []
+  },
+  "delivery": [],
+  "schema": 1
+}
